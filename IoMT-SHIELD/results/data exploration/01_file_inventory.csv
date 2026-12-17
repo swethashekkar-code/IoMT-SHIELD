@@ -1,0 +1,5 @@
+relative_path,file_name,extension,size_bytes,size_readable
+CIC_IoMT_2024_WiFi_MQTT_train.csv,CIC_IoMT_2024_WiFi_MQTT_train.csv,.csv,1694603977,1.58 GB
+CIC_IoMT_2024_WiFi_MQTT_test.csv,CIC_IoMT_2024_WiFi_MQTT_test.csv,.csv,377665848,360.17 MB
+CIC_IoMT_2024_WiFi_MQTT_train.parquet,CIC_IoMT_2024_WiFi_MQTT_train.parquet,.parquet,123886917,118.15 MB
+CIC_IoMT_2024_WiFi_MQTT_test.parquet,CIC_IoMT_2024_WiFi_MQTT_test.parquet,.parquet,22104752,21.08 MB

@@ -1,0 +1,15 @@
+file,feature_1,feature_2,correlation
+CIC_IoMT_2024_WiFi_MQTT_train.csv,Protocol Type,UDP,0.993401308473082
+CIC_IoMT_2024_WiFi_MQTT_train.csv,Rate,Srate,1.0
+CIC_IoMT_2024_WiFi_MQTT_train.csv,rst_flag_number,fin_count,1.0
+CIC_IoMT_2024_WiFi_MQTT_train.csv,ack_flag_number,TCP,0.9999862888106512
+CIC_IoMT_2024_WiFi_MQTT_train.csv,ack_flag_number,UDP,-0.9630683589582862
+CIC_IoMT_2024_WiFi_MQTT_train.csv,TCP,UDP,-0.9630812212254106
+CIC_IoMT_2024_WiFi_MQTT_train.csv,ARP,IPv,-1.0000000000000036
+CIC_IoMT_2024_WiFi_MQTT_train.csv,ARP,LLC,-1.0000000000000036
+CIC_IoMT_2024_WiFi_MQTT_train.csv,IPv,LLC,1.0
+CIC_IoMT_2024_WiFi_MQTT_train.csv,Max,Std,0.9909022639997785
+CIC_IoMT_2024_WiFi_MQTT_train.csv,Max,Radius,0.9909314837847466
+CIC_IoMT_2024_WiFi_MQTT_train.csv,AVG,Magnitue,0.9665065034366254
+CIC_IoMT_2024_WiFi_MQTT_train.csv,Std,Radius,0.9999217271386759
+CIC_IoMT_2024_WiFi_MQTT_train.csv,Number,Weight,0.9588385632884113

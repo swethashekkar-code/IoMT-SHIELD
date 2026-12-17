@@ -1,0 +1,3 @@
+file,rows,columns,numeric_columns,label_columns,duplicate_rows,duplicate_percentage
+CIC_IoMT_2024_WiFi_MQTT_test.csv,1614182,46,45,"Protocol Type, label",721880,44.72110332044342
+CIC_IoMT_2024_WiFi_MQTT_train.csv,7160831,46,45,"Protocol Type, label",2645426,36.94300284422297

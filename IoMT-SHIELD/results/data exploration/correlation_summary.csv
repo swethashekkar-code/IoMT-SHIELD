@@ -1,0 +1,3 @@
+dataset,numeric_features,high_correlation_pairs,threshold,sample_rows_used
+CIC_IoMT_2024_WiFi_MQTT_test,45,21,0.95,100000
+CIC_IoMT_2024_WiFi_MQTT_train,45,14,0.95,100000
